@@ -1,0 +1,9 @@
+----App Ideas----
+
+1. Keyboard/Mouse cleaning mode app:
+  -Locks the keyboard and mouse apps unless unlocked by a super secret keyboard combo shortcut
+  -Usefull for when you want to clean your computer without turning it off or messing anything up.
+  -Better than just logging off because you may lock yourself out of your computer by accidentally entering in wrong passwords too many times which can result in being permanently locked out of you computer.
+
+2. cd mkdir:
+  -A cli command that makes a directory but also "cd"s into it, reducing extra commands.
