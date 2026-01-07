@@ -10,4 +10,4 @@
 
 3. Battery management tui:
   -A tui for managing battery charge trigger/max state on thinkpad laptops
-  -Requires tp-battery-mode (aur) to be installed
+  -May require tp-battery-mode (aur) to be installed
