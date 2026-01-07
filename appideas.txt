@@ -7,3 +7,7 @@
 
 2. cd mkdir:
   -A cli command that makes a directory but also "cd"s into it, reducing extra commands.
+
+3. Battery management tui:
+  -A tui for managing battery charge trigger/max state on thinkpad laptops
+  -Requires tp-battery-mode (aur) to be installed
